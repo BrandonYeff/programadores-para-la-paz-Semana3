@@ -1,0 +1,15 @@
+Conceptos básicos de Git
+
+Repositorio:
+Es el lugar donde se almacena un proyecto junto con todos sus
+archivos y cambios, permitiendo tener un control organizado
+de todo el desarrollo.
+
+Commit:
+Es una acción que guarda los cambios realizados en el
+proyecto. Funciona como un punto de guardado con un mensaje
+que explica lo que se hizo.
+
+Push:
+Es el comando que se usa para subir los cambios del
+repositorio remoto, como es GitHub.

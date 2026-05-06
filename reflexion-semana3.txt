@@ -1,0 +1,15 @@
+¿Por que es importante que los proyectos de
+software mantengan un registro de cambios usando
+herramientas como Git?
+
+Es importante que los proyectos de software lleven
+un registro de cambios usando herramientas como
+Git porque permite tener control sobre todo lo que se
+hace en el proyecto. Gracias a esto, los desarrolladores
+pueden ver qué cambios se hicieron, cuándo y quién los hizo.
+También ayuda a corregir errores, ya que se puede
+volver a una versión anterior si algo falla. Además, facilita
+el trabajo en equipo, porque varias personas pueden trabajar
+en el mismo proyecto y organización del desarrollo, evitando
+perder información importante; en general, usar Git hace que
+el proceso de desarrollo sea más seguro, organizado y Profesional
